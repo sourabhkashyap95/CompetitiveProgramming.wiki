@@ -5,3 +5,4 @@ Good Reads:
 * Manhattan Distance
 1. https://stackoverflow.com/questions/8006697/finding-maximum-distance-between-x-y-coordinates
 2. https://stackoverflow.com/questions/22786752/maximum-minimum-manhattan-distance
+* https://trans4mind.com/personal_development/mathematics/series/sumNaturalSquares.htm
