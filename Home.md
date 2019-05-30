@@ -1,0 +1,7 @@
+Welcome to the competitive programming wiki!
+
+Good Reads:
+* https://www.wolframalpha.com/tour/
+* Manhattan Distance
+1. https://stackoverflow.com/questions/8006697/finding-maximum-distance-between-x-y-coordinates
+2. https://stackoverflow.com/questions/22786752/maximum-minimum-manhattan-distance
